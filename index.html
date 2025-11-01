@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Note Manager App</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="bg-light">
+  <div class="container my-4">
+    <h2 class="text-center text-primary mb-4">📝 Note Manager (CRUD + Axios + crudcrud)</h2>
+
+    <div class="row">
+      <!-- Note Form -->
+      <div class="col-md-6">
+        <form id="noteForm" class="card p-3 shadow-sm">
+          <div class="mb-3">
+            <label for="title" class="form-label">Note Title</label>
+            <input type="text" id="title" class="form-control" required />
+          </div>
+
+          <div class="mb-3">
+            <label for="description" class="form-label">Note Description</label>
+            <textarea id="description" class="form-control" rows="3" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Add Note</button>
+        </form>
+      </div>
+
+      <!-- Filter & Counters -->
+      <div class="col-md-6">
+        <div class="card p-3 shadow-sm">
+          <div class="mb-3">
+            <label for="filter" class="form-label">Filter Notes by Title</label>
+            <input
+              type="text"
+              id="filter"
+              class="form-control"
+              placeholder="Type to search..."
+            />
+          </div>
+          <p><strong>Total Notes:</strong> <span id="totalCount">0</span></p>
+          <p><strong>Filtered Notes:</strong> <span id="filteredCount">0</span></p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+    <h4 class="mt-4">Your Notes</h4>
+    <ul id="noteList" class="list-group"></ul>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.5.1/axios.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
